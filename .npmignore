@@ -1,0 +1,10 @@
+src/
+examples/
+node_modules/
+.git/
+.github/
+tsconfig.json
+rollup.config.js
+*.log
+.DS_Store
+
